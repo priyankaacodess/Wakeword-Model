@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist-info/
+.venv/
+.env
+.env.*
+.DS_Store
+
+# Data
+/data/**
+*.zip
+
+# Models
+/models/*.tflite
+/models/*.onnx
+
+# Outputs
+/outputs/

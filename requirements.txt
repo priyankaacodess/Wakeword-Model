@@ -1,0 +1,9 @@
+openwakeword
+numpy
+scipy
+sounddevice
+requests
+tqdm
+PyYAML
+audiomentations
+soundfile

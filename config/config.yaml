@@ -1,0 +1,42 @@
+wake_word: "hey buddy"
+output_dir: "data/positive"
+
+# Variations help with punctuation/intonation differences
+variations:
+  - "hey buddy"
+  - "hey, buddy"
+  - "hey buddy!"
+  - "hey buddy?"
+
+# Replace with actual voice IDs from ElevenLabs
+voice_ids:
+  - "FZkK3TvQ0pjyDmT8fzIW"
+  - "TRnaQb7q41oL7sV0w6Bu"
+  - "XcWoPxj7pwnIgM3dQnWv"
+
+elevenlabs:
+  api_key_env: "ELEVENLABS_API_KEY"
+  model_id: "eleven_multilingual_v2"
+  output_format: "pcm_16000"
+  enable_logging: false
+  voice_settings:
+    stability: 0.6
+    similarity_boost: 0.7
+
+# Augmentation settings
+augmentation:
+  copies_per_clip: 6
+  add_gaussian_noise: true
+  time_stretch: true
+  pitch_shift: true
+  gain: true
+  shift: true
+  add_background_noise: true
+  background_noise_dir: "data/noise"
+
+# Inference settings
+inference:
+  model_path: "models/hey_buddy.tflite"
+  threshold: 0.5
+  consecutive_hits: 2
+  cooldown_seconds: 1.5
